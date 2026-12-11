@@ -32,9 +32,9 @@ Examples from the history:
 
 | Date | Exchange | Commits |
 | --- | --- | --- |
-| 11-19 | Node → World Model: real Node messages were all rejected by the parser because of `schema_version: "0.2"`. Fixed and confirmed the same day | [2a28373](https://github.com/HY-LG-EYEAR/eyear-team/commit/2a28373), [0f58b60](https://github.com/HY-LG-EYEAR/eyear-team/commit/0f58b60) |
-| 11-25 → 11-26 | A dry run with a recorded Node session found the sleep question asked twice. The World Model fixed the person ID inside a track the next day | [37855b6](https://github.com/HY-LG-EYEAR/eyear-team/commit/37855b6), [b4f5a81](https://github.com/HY-LG-EYEAR/eyear-team/commit/b4f5a81) |
-| 11-26 | World Model added an appliance simulator, so the integration plan moved appliance tests from step 8 to step 2 | [b9907ae](https://github.com/HY-LG-EYEAR/eyear-team/commit/b9907ae) |
+| 11-19 | Node → World Model: real Node messages were all rejected by the parser because of `schema_version: "0.2"`. Fixed and confirmed the same day | [23c1fa7](https://github.com/restvatikan/LG-EYEAR/commit/23c1fa7), [065c630](https://github.com/restvatikan/LG-EYEAR/commit/065c630) |
+| 11-25 → 11-26 | A dry run with a recorded Node session found the sleep question asked twice. The World Model fixed the person ID inside a track the next day | [48cdda1](https://github.com/restvatikan/LG-EYEAR/commit/48cdda1), [5e129ba](https://github.com/restvatikan/LG-EYEAR/commit/5e129ba) |
+| 11-26 | World Model added an appliance simulator, so the integration plan moved appliance tests from step 8 to step 2 | [a36cf11](https://github.com/restvatikan/LG-EYEAR/commit/a36cf11) |
 
 ## Contents
 

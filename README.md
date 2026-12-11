@@ -2,7 +2,7 @@
 
 **EYEAR: Eyes and Ears for Proactive Home Appliance Orchestration Based on Residents' Location and State**
 
-Project overview and documents for [EYEAR](https://github.com/HY-LG-EYEAR) (Hanyang University, Fall 2026, CSE406 Software Engineering & ITE351 AI & Applications).
+Project overview and documents for [EYEAR](README.md) (Hanyang University, Fall 2026, CSE406 Software Engineering & ITE351 AI & Applications).
 
 EYEAR (EYE + EAR) is a distributed perception and proactive orchestration system meant to extend the contextual awareness of an AI home hub such as LG ThinQ ON. A room-level **EYEAR Node** combines a camera, microphone, speaker, and two mmWave radars with local pre-trained models and reports semantic observations instead of raw audio and video. A **World Model** fuses all rooms into one versioned home snapshot. Four role-based agents (Cleaning, Noise, Temperature, Lighting) make proposals, and a central **Orchestrator** accepts the ones that do not conflict, lets an LLM choose among the agents' options when they do (with a deterministic fallback), and validates every command before it is sent. When a resident appears to be resting, the system asks by voice whether they are going to sleep instead of guessing.
 
@@ -62,18 +62,18 @@ A "no", an unclear answer, or no answer leaves the lights and curtain unchanged;
 
 | Repository | Purpose | Maintainer |
 | --- | --- | --- |
-| [eyear-node](https://github.com/HY-LG-EYEAR/eyear-node) | Room-level sensing, local perception, voice I/O, enrollment server | Banseok Shin |
-| [eyear-worldmodel](https://github.com/HY-LG-EYEAR/eyear-worldmodel) | Home-wide state, appliance simulator, and 3D simulation | Hyochang Lee |
-| [eyear-orchestrator](https://github.com/HY-LG-EYEAR/eyear-orchestrator) | Agents, learned models, and central orchestration | Jungbin Song |
-| [eyear-app](https://github.com/HY-LG-EYEAR/eyear-app) | Expo (React Native) mobile app and Spring Boot backend | Yewon Joung |
+| [eyear-node](eyear-node/) | Room-level sensing, local perception, voice I/O, enrollment server | Banseok Shin |
+| [eyear-worldmodel](eyear-worldmodel/) | Home-wide state, appliance simulator, and 3D simulation | Hyochang Lee |
+| [eyear-orchestrator](eyear-orchestrator/) | Agents, learned models, and central orchestration | Jungbin Song |
+| [eyear-app](eyear-app/) | Expo (React Native) mobile app and Spring Boot backend | Yewon Joung |
 
 **Project and team**
 
 | Repository | Purpose |
 | --- | --- |
-| [LG-EYEAR](https://github.com/HY-LG-EYEAR/LG-EYEAR) | This page: system overview, course documents, presentation, and demo video |
-| [eyear-team](https://github.com/HY-LG-EYEAR/eyear-team) | How the team coordinated (git-based inboxes read by each member's Claude Code agent), the connection map of all components, and the AWS EC2 server configuration (systemd services, Mosquitto, automatic deployment) |
-| [.github](https://github.com/HY-LG-EYEAR/.github) | Organization profile shown on the [HY-LG-EYEAR](https://github.com/HY-LG-EYEAR) GitHub page |
+| [LG-EYEAR](./) | This page: system overview, course documents, presentation, and demo video |
+| [eyear-team](eyear-team/) | How the team coordinated (git-based inboxes read by each member's Claude Code agent), the connection map of all components, and the AWS EC2 server configuration (systemd services, Mosquitto, automatic deployment) |
+| [.github](org-profile/) | Organization profile shown on the [HY-LG-EYEAR](README.md) GitHub page |
 
 ## Documents
 
@@ -90,7 +90,7 @@ A "no", an unclear answer, or no answer leaves the lights and curtain unchanged;
 
 ## Status
 
-All connections between the Node, World Model, Orchestrator, appliance simulator, and app are implemented on both sides except the two app connections listed under Limitations; see [eyear-team connections](https://github.com/HY-LG-EYEAR/eyear-team/blob/main/docs/connections.md) (Korean).
+All connections between the Node, World Model, Orchestrator, appliance simulator, and app are implemented on both sides except the two app connections listed under Limitations; see [eyear-team connections](eyear-team/docs/connections.md) (Korean).
 
 ### Verification
 
@@ -116,4 +116,4 @@ All connections between the Node, World Model, Orchestrator, appliance simulator
 | Hyochang Lee | Data fusion and simulation (World Model, appliance simulator, 3D simulation) |
 | Yewon Joung | Full-stack (mobile app and backend) |
 
-Cross-component requests and updates were exchanged through git-based inboxes that each member's Claude Code agent reads at the start of a session. See [eyear-team](https://github.com/HY-LG-EYEAR/eyear-team).
+Cross-component requests and updates were exchanged through git-based inboxes that each member's Claude Code agent reads at the start of a session. See [eyear-team](eyear-team/).
